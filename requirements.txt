@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langserve
+python-dotenv
+streamlit
+requests
+sse_starlette
